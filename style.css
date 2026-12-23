@@ -476,7 +476,7 @@ footer p{margin:6px 0 0;font-size:15px}
 .m3 .hero{background:radial-gradient(circle at 8% 30%,var(--dao) 0 110px,transparent 111px),radial-gradient(circle at 94% 74%,var(--xnhat) 0 150px,transparent 151px),var(--nen)}
 .m3 .hero::before{width:300px;height:300px;right:-80px;top:-110px}
 .m3 .hero h1{letter-spacing:0}
-.m3 .hero h1 em{font-style:italic}
+.m3 .hero h1 em{font-style:normal}
 .m3 .khau-hieu{font-style:italic;font-weight:700}
 .m3 .vong{border-radius:50%}
 .m3 .the .im{border-radius:120px 120px 16px 16px;height:210px;padding:34px 34px 0}
